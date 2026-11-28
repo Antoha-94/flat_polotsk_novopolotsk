@@ -1,3 +1,7 @@
+> **Репозиторий переехал.** Актуальная версия: https://github.com/AnthonyFPN/flat_polotsk_novopolotsk
+>
+> **This repository has moved.** The current version is: https://github.com/AnthonyFPN/flat_polotsk_novopolotsk
+
 Описание:
 При публикации нового поста в группе vkontakte, на сервер отправляется Callback API и пост записывается в БД.
 Затем по расписанию crone - запись из БД публикуется в telegram канале, странице facebook, группе odnoklassniki, странице Twitter, канале Viber
